@@ -1,5 +1,3 @@
-Welcome to the FE-newsstand wiki!
-
 ## 📌 목차  
 - [[🛠 기술 스택 선정 이유]]  
 - [[프로젝트 구조]]  
