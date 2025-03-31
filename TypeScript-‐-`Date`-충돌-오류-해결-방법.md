@@ -1,3 +1,5 @@
+# TypeScript ‐ `Date` 충돌 오류 해결 방법
+
 ## 오류 설명
 TypeScript에서 `new Date()`를 호출할 때 다음과 같은 오류가 발생하는 경우가 있습니다:
 
